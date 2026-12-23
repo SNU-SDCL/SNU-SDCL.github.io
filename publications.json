@@ -1,12 +1,6 @@
 {
   "publications": [
     {
-      "year": "2026",
-      "reference": "Heeseung Lee†, Jiwoo Choi†, Daeho Kim†, Byeongho Park, Jung-Hoon Lee, Sang Kyu Kwak*, Seok Su Sohn*, Byungju Lee*, Sang Soo Han*, \"CataLOG: Literature knowledge extraction and graph-based retrieval for oxygen evolution electrocatalysis\", Bulletin of the Korean Chemical Society, (2026) 47(12) 1560. († Equal contribution).",
-      "doi": "10.1002/bkcs.70244",
-      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/bkcs.70244"
-    },
-    {
       "year": "Submitted",
       "reference": "Nayeon Kim, Heeseung Lee, Daeho Kim, Hyuk Jun Yoo, and Sang Soo Han*, \"Experimental Procedures Encode Chemical Context for Cross-Laboratory Prediction of Gold Nanorod Synthesis\", Submitted.",
       "doi": "",
@@ -29,6 +23,12 @@
       "reference": "Y. J. Jang†, J. Choi†, Y. Kim†, J. S. Myeong, S.-C. Kim, J. Manassa, R. Hovden, M.-H. Jung, J. H. Moon, S. S. Han*, B. C. Park*, and Y. K. Kim*, \"Adaptive Fe-Site Reconstruction for Efficient Water Oxidation\", Submitted. († Equal contribution).",
       "doi": "",
       "url": ""
+    },
+    {
+      "year": "2026",
+      "reference": "Heeseung Lee†, Jiwoo Choi†, Daeho Kim†, Byeongho Park, Jung-Hoon Lee, Sang Kyu Kwak*, Seok Su Sohn*, Byungju Lee*, Sang Soo Han*, \"CataLOG: Literature knowledge extraction and graph-based retrieval for oxygen evolution electrocatalysis\", Bulletin of the Korean Chemical Society, (2026) 47(12) 1560. († Equal contribution).",
+      "doi": "10.1002/bkcs.70244",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/bkcs.70244"
     },
     {
       "year": "2026",
